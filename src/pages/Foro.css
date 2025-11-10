@@ -1,0 +1,42 @@
+/* Foro style */
+
+.foro-page {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #1a1a1a;
+  color: #f5f5f5;
+}
+
+.foro-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.preguntas-list {
+  margin-bottom: 30px;
+}
+
+.pregunta-card {
+  background: #2b2b2b;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.nuevo-pregunta textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background: #1f1f1f;
+  color: #fff;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+
+.nuevo-pregunta button {
+  display: inline-block;
+  margin-top: 5px;
+}

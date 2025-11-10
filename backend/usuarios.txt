@@ -1,0 +1,32 @@
+[
+  {
+    "username": "beto",
+    "email": "beto@gmail.com",
+    "password": "345"
+  },
+  {
+    "username": "Mercy",
+    "email": "hola@gmail.com",
+    "password": "456"
+  },
+  {
+    "username": "jose",
+    "email": "jose@gmail.com",
+    "password": "567"
+  },
+  {
+    "username": "miguel",
+    "email": "migue@gmail.com",
+    "password": "123"
+  },
+  {
+    "username": "juliana",
+    "email": "juli@hoja.com",
+    "password": "111"
+  },
+  {
+    "username": "chanchi",
+    "email": "chanchi@gmail.com",
+    "password": "123"
+  }
+]
